@@ -106,7 +106,7 @@ RandomizedSearchCV explores a wide parameter space cheaply, identifying promisin
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/drug-bioactivity.git
+git clone https://github.com/vp763/Drug-Bioactivity-Prediction.git
 cd drug-bioactivity
 
 # Install dependencies
